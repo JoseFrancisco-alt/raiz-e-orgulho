@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,700;1,9..144,900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <div class="bg-base" id="bgBase" aria-hidden="true"></div>
@@ -31,24 +31,34 @@
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
   </header>
 
-  <!-- HERO -->
-  <section class="hero" id="topo" data-theme="sun">
-    <div class="hero-text">
+  <!-- HERO: título no centro, fotos espalhadas em volta -->
+  <section class="hero2" id="topo" data-theme="sun">
+    <svg class="sun2" viewBox="0 0 600 600" aria-hidden="true"><g class="rays"></g><circle cx="300" cy="300" r="150"/></svg>
+    <div class="hp-wrap" aria-hidden="true">
+      <figure class="hp hp1" data-depth="-0.25"><img src="img/raiz-13.jpg" alt=""></figure>
+      <figure class="hp hp2" data-depth="0.18"><img src="img/raiz-29.jpg" alt=""></figure>
+      <figure class="hp hp3" data-depth="-0.15"><img src="img/raiz-43.jpg" alt=""></figure>
+      <figure class="hp hp4" data-depth="0.22"><img src="img/raiz-48.jpg" alt=""></figure>
+      <figure class="hp hp5" data-depth="-0.35"><img src="img/raiz-25.jpg" alt=""></figure>
+      <figure class="hp hp6" data-depth="0.3"><img src="img/raiz-39.jpg" alt=""></figure>
+    </div>
+    <div class="h2-center">
       <p class="tag"><span class="pride" aria-hidden="true"></span>Barbearia LGBTQIAPN+ · Maceió</p>
-      <h1 class="hero-title">Seu cabelo.<br>Sua <em>raiz.</em><br>Seu orgulho.</h1>
-      <p class="hero-sub">Especialista em cacheados e crespos. Atendemos todos os tipos de cabelo, num espaço feito pra você ser quem é.</p>
+      <h1 class="h2-title">Seu cabelo, <em>sua raiz,</em> seu <em>orgulho.</em></h1>
+      <p class="h2-sub">Especialista em cacheados e crespos. Todos os tipos de cabelo, num espaço feito pra você ser quem é.</p>
       <div class="hero-ctas">
         <a href="#" class="btn btn-dark js-wa">Agendar no WhatsApp</a>
         <a href="#galeria" class="btn btn-line">Ver cortes</a>
       </div>
     </div>
-    <div class="hero-visual">
-      <svg class="sun" viewBox="0 0 600 600" aria-hidden="true">
-        <g class="rays"></g>
-        <circle cx="300" cy="300" r="150"/>
-      </svg>
-      <img class="hero-photo" src="img/raiz-17.jpg" alt="Cliente com cabelo cacheado roxo, de perfil, na parede laranja da barbearia">
-      <span class="sticker">Você<br>é sol</span>
+  </section>
+
+  <!-- FOTO QUE CRESCE ATÉ OCUPAR A TELA -->
+  <section class="grow" id="grow" data-theme="sun" aria-label="Não é só um corte">
+    <div class="grow-pin">
+      <p class="grow-note">Não é só um corte. É uma forma de expressão, de identidade e de liberdade.</p>
+      <h2 class="grow-title">Não é só<br><em>um corte.</em></h2>
+      <div class="grow-card" id="growCard"><img src="img/raiz-17.jpg" alt="Cliente com cachos roxos, de perfil, na parede laranja da barbearia"><span class="sticker">Você<br>é sol</span></div>
     </div>
   </section>
 
@@ -148,6 +158,6 @@
   <a href="#" class="wa-float js-wa" aria-label="Agendar no WhatsApp">Agendar</a>
 
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="script.js?v=1"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

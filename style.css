@@ -168,3 +168,61 @@ body { --accent: var(--gold); --bg: var(--sun); }
   .hero-text > *, .rv { opacity: 1; transform: none; }
 }
 .card .ph img, .g img { object-position: 50% 18%; }
+
+/* =========================================================
+   TOPO NOVO (inspirado em Rendezvous + Blind Barber)
+   ========================================================= */
+.hero2 { position: relative; min-height: 100svh; display: grid; place-items: center; padding: 120px var(--gutter) 80px; overflow: hidden; text-align: center; }
+.sun2 { position: absolute; left: 50%; top: 50%; width: min(70vw, 720px); aspect-ratio: 1; translate: -50% -50%; fill: var(--gold); opacity: .22; animation: spin 80s linear infinite; pointer-events: none; }
+.h2-center { position: relative; z-index: 3; max-width: 980px; display: grid; justify-items: center; }
+.h2-title { margin: 0 0 26px; font: 600 clamp(54px, 8.6vw, 150px)/.9 var(--display); letter-spacing: -.03em; }
+.h2-title em { font-weight: 900; font-style: italic; color: var(--gold); }
+.h2-sub { max-width: 46ch; margin: 0 0 32px; font-size: 19px; opacity: .92; }
+.hero2 .hero-ctas { justify-content: center; }
+.hero2 .tag { margin-bottom: 26px; }
+
+.hp-wrap { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.hp { position: absolute; margin: 0; overflow: hidden; border-radius: 18px; box-shadow: 0 30px 60px -24px rgba(0,0,0,.6); aspect-ratio: 4 / 5;
+  opacity: 0; scale: .6; transition: opacity .8s var(--ease), scale .9s var(--ease); will-change: translate; }
+.hp.in { opacity: 1; scale: 1; }
+.hp img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.hp1 { left: 3%; top: 14%; width: 12vw; rotate: -7deg; }
+.hp2 { left: 10%; top: 60%; width: 10vw; rotate: 5deg; }
+.hp3 { right: 4%; top: 12%; width: 11vw; rotate: 6deg; }
+.hp4 { right: 11%; top: 60%; width: 12.5vw; rotate: -4deg; }
+.hp5 { left: 22%; top: 4%; width: 6.5vw; rotate: 3deg; opacity: .9; }
+.hp6 { right: 25%; bottom: 3%; width: 7vw; rotate: -3deg; }
+
+/* foto que cresce */
+.grow { position: relative; height: 230svh; }
+.grow-pin { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; }
+.grow-note { position: absolute; z-index: 3; left: var(--gutter); top: 96px; max-width: 30ch; margin: 0; font: 500 13px/1.5 "Courier New", monospace; letter-spacing: .04em; text-transform: uppercase; }
+.grow-title { position: absolute; z-index: 1; top: 14%; left: 0; right: 0; margin: 0; text-align: center; font: 600 clamp(48px, 7.5vw, 130px)/.92 var(--display); letter-spacing: -.03em; }
+.grow-title em { font-style: italic; font-weight: 900; color: var(--gold); }
+.grow-card { position: absolute; z-index: 2; left: var(--gutter); right: var(--gutter); top: 8svh; bottom: 6svh; overflow: hidden; border-radius: 20px; clip-path: inset(30% 36% 30% 36% round 28px); will-change: clip-path; }
+.grow-card img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; transform-origin: 50% 40%; }
+.grow-card .sticker { right: 4%; bottom: 8%; }
+
+@media (max-width: 900px) {
+  .hero2 { padding-top: 100px; }
+  .hp1 { left: -4%; top: 9%; width: 28vw; }
+  .hp3 { right: -4%; top: 10%; width: 26vw; }
+  .hp2 { left: -3%; top: auto; bottom: 4%; width: 24vw; }
+  .hp4 { right: -3%; top: auto; bottom: 6%; width: 26vw; }
+  .hp5, .hp6 { display: none; }
+  .h2-title { font-size: 13vw; }
+  .h2-sub { font-size: 16px; }
+  .sun2 { width: 120vw; }
+  .grow-note { top: 80px; font-size: 11px; }
+  .grow-title { top: 18%; }
+}
+@media (prefers-reduced-motion: reduce) { .hp { opacity: 1; scale: 1; } .grow { height: auto; } .grow-pin { position: relative; } }
+.grow-title { z-index: 3; top: 12%; text-shadow: 0 10px 40px rgba(0,0,0,.25); }
+.grow-card img { object-position: 50% 42%; }
+@media (max-width: 900px) {
+  .hero2 { padding-top: 190px; padding-bottom: 150px; align-items: start; }
+  .hp1 { left: -5%; top: 68px; width: 24vw; }
+  .hp3 { right: -5%; top: 74px; width: 23vw; }
+  .hp2 { width: 22vw; bottom: 2%; }
+  .hp4 { width: 23vw; bottom: 3%; }
+}
